@@ -1,0 +1,8 @@
+{
+  "name": "SHINAAI - Shina Language OCR & Knowledge Platform",
+  "description": "A production-ready multilingual OCR + AI knowledge platform specialized for extracting and understanding Shina language grammar books.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
